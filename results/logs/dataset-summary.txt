@@ -1,0 +1,37 @@
+Resume du dataset
+=================
+Source: Dataset officiel fourni par le professeur
+Fichier brut: /home/meyssem/tp-hadoop-web-analysis/dataset/raw/covid19_tweets.csv
+Nom du fichier source: covid19_tweets.csv
+Taille du fichier source: 68713814 octets
+Format: CSV, separateur ',', encodage utf-8-sig
+Colonnes originales: user_name, user_location, user_description, user_created, user_followers, user_friends, user_favourites, user_verified, date, text, hashtags, source, is_retweet
+Colonne identifiant: numero de ligne
+Colonne date: date
+Colonne texte: text
+Colonne hashtags: hashtags
+Lignes lues: 179108
+Lignes ecrites: 179108
+Lignes rejetees: 0
+Nombre de tweets: 179108
+Tweets avec au moins un hashtag: 127851
+Nombre total de hashtags extraits: 265447
+CSV normalise: /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.csv
+TSV normalise: /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.tsv
+
+Methode de nettoyage:
+- lecture CSV avec le module standard csv;
+- detection des colonnes par noms possibles;
+- suppression des retours a la ligne et espaces multiples dans le texte;
+- remplacement des caracteres invalides d encodage par le caractere standard de substitution;
+- conversion des dates connues au format ISO YYYY-MM-DD;
+- lecture de la colonne hashtags officielle quand elle existe;
+- extraction complementaire des hashtags presents dans le texte avec expression reguliere;
+- conversion des hashtags en minuscules.
+
+Cinq exemples normalises:
+- 1 | 2020-07-25 | If I smelled the scent of hand sanitizers today on someone in the past, I would think they | 
+- 2 | 2020-07-25 | Hey @Yankees @YankeesPR and @MLB - wouldn't it have made more sense to have the players pa | 
+- 3 | 2020-07-25 | @diane3443 @wdunlap @realDonaldTrump Trump never once claimed #COVID19 was a hoax. We all  | #covid19
+- 4 | 2020-07-25 | @brookbanktv The one gift #COVID19 has give me is an appreciation for the simple things th | #covid19
+- 5 | 2020-07-25 | 25 July : Media Bulletin on Novel #CoronaVirusUpdates #COVID19 @kansalrohit69 @DrSyedSehri | #coronavirusupdates #covid19

@@ -1,0 +1,351 @@
+
+============================================================
+Version Java
+============================================================
+$ java -version
+openjdk version "1.8.0_492"
+OpenJDK Runtime Environment (build 1.8.0_492-8u492-ga~us2-0ubuntu1~24.04.1-b09)
+OpenJDK 64-Bit Server VM (build 25.492-b09, mixed mode)
+
+============================================================
+Version Hadoop
+============================================================
+$ hadoop version
+Hadoop 3.4.1
+Source code repository https://github.com/apache/hadoop.git -r 4d7825309348956336b8f06a08322b78422849b1
+Compiled by mthakur on 2024-10-09T14:57Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum 7292fe9dba5e2e44e3a9f763fce3e680
+This command was run using /usr/local/hadoop/share/hadoop/common/hadoop-common-3.4.1.jar
+
+============================================================
+Version Hive
+============================================================
+$ hive --version || beeline --version
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/meyssem/.local/apache-hive-3.1.3-bin/lib/log4j-slf4j-impl-2.17.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/local/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Hive 3.1.3
+Git git://MacBook-Pro.fios-router.home/Users/ngangam/commit/hive -r 4df4d75bf1e16fe0af75aad0b4179c34c07fc975
+Compiled by ngangam on Sun Apr 3 16:58:16 EDT 2022
+From source with checksum 5da234766db5dfbe3e92926c9bbab2af
+
+============================================================
+Processus jps
+============================================================
+$ jps
+125730 Jps
+
+============================================================
+Rapport HDFS
+============================================================
+$ hdfs dfsadmin -report
+2026-06-26 09:49:08,589 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1016179482624 (946.39 GB)
+DFS Remaining: 1016010612736 (946.23 GB)
+DFS Used: 168869888 (161.05 MB)
+DFS Used%: 0.02%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: MSI.localdomain
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 168869888 (161.05 MB)
+Non DFS Used: 9929338880 (9.25 GB)
+DFS Remaining: 1016010612736 (946.23 GB)
+DFS Used%: 0.02%
+DFS Remaining%: 93.98%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Jun 26 09:49:08 CEST 2026
+Last Block Report: Thu Jun 25 00:04:08 CEST 2026
+Num of Blocks: 58
+
+
+
+============================================================
+Liste HDFS du TP
+============================================================
+$ hdfs dfs -ls -R /user/meyssem/tp_bigdata
+2026-06-26 09:49:09,478 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive/tweets_csv
+-rw-r--r--   1 meyssem supergroup   30061712 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive/tweets_csv/tweets_normalized.csv
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/covid19
+-rw-r--r--   1 meyssem supergroup          0 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/covid19/_SUCCESS
+-rw-r--r--   1 meyssem supergroup         16 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/covid19/part-r-00000
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:30 /user/meyssem/tp_bigdata/mapreduce-output/hashtags
+-rw-r--r--   1 meyssem supergroup          0 2026-06-26 09:30 /user/meyssem/tp_bigdata/mapreduce-output/hashtags/_SUCCESS
+-rw-r--r--   1 meyssem supergroup     552478 2026-06-26 09:30 /user/meyssem/tp_bigdata/mapreduce-output/hashtags/part-r-00000
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/total
+-rw-r--r--   1 meyssem supergroup          0 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/total/_SUCCESS
+-rw-r--r--   1 meyssem supergroup         20 2026-06-26 09:29 /user/meyssem/tp_bigdata/mapreduce-output/total/part-r-00000
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed
+-rw-r--r--   1 meyssem supergroup   30061712 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed/tweets_normalized.csv
+-rw-r--r--   1 meyssem supergroup   29938804 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed/tweets_normalized.tsv
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/raw
+-rw-r--r--   1 meyssem supergroup   68713814 2026-06-26 09:27 /user/meyssem/tp_bigdata/raw/covid19_tweets.csv
+
+============================================================
+Taille dataset local
+============================================================
+$ du -h /home/meyssem/tp-hadoop-web-analysis/dataset/raw/covid19_tweets.csv /home/meyssem/tp-hadoop-web-analysis/dataset/processed/*
+66M	/home/meyssem/tp-hadoop-web-analysis/dataset/raw/covid19_tweets.csv
+29M	/home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.csv
+29M	/home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.tsv
+
+============================================================
+Nombre de lignes du dataset officiel brut
+============================================================
+$ wc -l /home/meyssem/tp-hadoop-web-analysis/dataset/raw/covid19_tweets.csv
+375824 /home/meyssem/tp-hadoop-web-analysis/dataset/raw/covid19_tweets.csv
+
+============================================================
+Nombre de lignes normalisees
+============================================================
+$ wc -l /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.csv /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.tsv
+  179109 /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.csv
+  179109 /home/meyssem/tp-hadoop-web-analysis/dataset/processed/tweets_normalized.tsv
+  358218 total
+
+============================================================
+Resultats MapReduce locaux
+============================================================
+$ sed -n '1,180p' /home/meyssem/tp-hadoop-web-analysis/results/mapreduce/mapreduce-summary.txt
+Resume MapReduce
+================
+Date: Fri Jun 26 09:30:15 CEST 2026
+Fichier entree HDFS: /user/meyssem/tp_bigdata/processed/tweets_normalized.tsv
+JAR: /home/meyssem/tp-hadoop-web-analysis/mapreduce/target/tweet-analysis-1.0.0.jar
+Jobs executes: total, specific, hashtags
+Etat final: SUCCEEDED
+
+Nombre total de tweets:
+TOTAL_TWEETS	179108
+
+Occurrences de #COVID19:
+#covid19	100009
+
+Dix premiers hashtags par frequence:
+#covid19	100009
+#coronavirus	10174
+#covid	1636
+#pandemic	1624
+#india	1171
+#corona	1161
+#trump	1091
+#lockdown	961
+#coronaviruspandemic	882
+#covid_19	826
+
+Applications YARN terminees si disponibles:
+2026-06-26 09:30:15,302 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-06-26 09:30:15,348 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):3
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1782338655592_0001	comptage total des tweets	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0001
+application_1782338655592_0002	comptage du hashtag #covid19	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0002
+application_1782338655592_0003	frequence de tous les hashtags	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0003
+
+============================================================
+Resultats Hive locaux
+============================================================
+$ sed -n '1,240p' /home/meyssem/tp-hadoop-web-analysis/results/hive/hive-analysis-output.txt
+section
+VERIFICATION - Bases Hive
+database_name
+default
+tp_bigdata
+section
+VERIFICATION - Tables Hive
+tab_name
+tweets
+section
+VERIFICATION - Description de la table tweets
+col_name	data_type	comment
+# col_name            	data_type           	comment             
+tweet_id            	string              	from deserializer   
+tweet_date          	string              	from deserializer   
+tweet_text          	string              	from deserializer   
+hashtags            	string              	from deserializer   
+	 	 
+# Detailed Table Information	 	 
+Database:           	tp_bigdata          	 
+OwnerType:          	USER                	 
+Owner:              	meyssem             	 
+CreateTime:         	Fri Jun 26 09:37:18 CEST 2026	 
+LastAccessTime:     	UNKNOWN             	 
+Retention:          	0                   	 
+Location:           	hdfs://localhost:9000/user/meyssem/tp_bigdata/hive/tweets_csv	 
+Table Type:         	EXTERNAL_TABLE      	 
+Table Parameters:	 	 
+	EXTERNAL            	TRUE                
+	bucketing_version   	2                   
+	numFiles            	1                   
+	skip.header.line.count	1                   
+	totalSize           	30061712            
+	transient_lastDdlTime	1782459438          
+	 	 
+# Storage Information	 	 
+SerDe Library:      	org.apache.hadoop.hive.serde2.OpenCSVSerde	 
+InputFormat:        	org.apache.hadoop.mapred.TextInputFormat	 
+OutputFormat:       	org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat	 
+Compressed:         	No                  	 
+Num Buckets:        	-1                  	 
+Bucket Columns:     	[]                  	 
+Sort Columns:       	[]                  	 
+Storage Desc Params:	 	 
+	escapeChar          	\\                  
+	quoteChar           	\"                  
+	separatorChar       	,                   
+	serialization.format	1                   
+section
+VERIFICATION - Apercu des tweets
+tweet_id	tweet_date	tweet_text	hashtags
+1	2020-07-25	If I smelled the scent of hand sanitizers today on someone in the past, I would think they were so intoxicated that… https://t.co/QZvYbrOgb0	
+2	2020-07-25	Hey @Yankees @YankeesPR and @MLB - wouldn't it have made more sense to have the players pay their respects to the A… https://t.co/1QvW0zgyPu	
+3	2020-07-25	@diane3443 @wdunlap @realDonaldTrump Trump never once claimed #COVID19 was a hoax. We all claim that this effort to… https://t.co/Jkk8vHWHb3	#covid19
+4	2020-07-25	@brookbanktv The one gift #COVID19 has give me is an appreciation for the simple things that were always around me… https://t.co/Z0pOAlFXcW	#covid19
+5	2020-07-25	25 July : Media Bulletin on Novel #CoronaVirusUpdates #COVID19 @kansalrohit69 @DrSyedSehrish @airnewsalerts @ANI… https://t.co/MN0EEcsJHh	#coronavirusupdates #covid19
+6	2020-07-25	#coronavirus #covid19 deaths continue to rise. It's almost as bad as it ever was. Politicians and businesses want… https://t.co/hXMHooXX2C	#coronavirus #covid19
+7	2020-07-25	How #COVID19 Will Change Work in General (and recruiting, specifically) via/ @ProactiveTalent #Recruiting… https://t.co/bjZxzGPMbK	#covid19 #recruiting
+8	2020-07-25	You now have to wear face coverings when out shopping - this includes a visit to your local Community Pharmacy… https://t.co/OSu5Q4kdd7	
+9	2020-07-25	Praying for good health and recovery of @ChouhanShivraj . #covid19 #covidPositive	#covid19 #covidpositive
+10	2020-07-25	POPE AS GOD - Prophet Sadhu Sundar Selvaraj. Watch here at https://t.co/7X5RTyKVji #HurricaneHanna #COVID19… https://t.co/06dZcGUnwL	#hurricanehanna #covid19
+section
+ANALYSE 1 - Nombre total de tweets
+total_tweets
+179108
+section
+ANALYSE 2 - Nombre de tweets par date
+tweet_date	nombre_tweets
+2020-07-24	295
+2020-07-25	16881
+2020-07-26	7500
+2020-07-27	7500
+2020-07-28	7500
+2020-07-29	2780
+2020-07-30	1980
+2020-07-31	7500
+2020-08-01	7500
+2020-08-02	7500
+2020-08-04	7500
+2020-08-06	7214
+2020-08-07	1060
+2020-08-08	7500
+2020-08-09	7500
+2020-08-10	4891
+2020-08-11	7500
+2020-08-12	7500
+2020-08-13	7500
+2020-08-14	7500
+2020-08-16	7500
+2020-08-17	7500
+2020-08-18	7500
+2020-08-22	11555
+2020-08-29	4077
+2020-08-30	8375
+section
+ANALYSE 3 - Top 20 des hashtags
+hashtag	occurrences
+#covid19	100009
+#coronavirus	10174
+#covid	1636
+#pandemic	1624
+#india	1171
+#corona	1161
+#trump	1091
+#lockdown	961
+#coronaviruspandemic	882
+#covid_19	826
+#wearamask	794
+#coronavirusupdate	721
+#odisha	705
+#vaccine	699
+#china	539
+#indiafightscorona	538
+#coronavirusupdates	521
+#staysafe	495
+#breaking	480
+#usa	479
+section
+ANALYSE 4 - Occurrences exactes de #COVID19
+hashtag	occurrences
+#covid19	100009
+section
+BONUS - Tweets sans hashtag
+tweets_sans_hashtag
+51257
+section
+BONUS - Nombre moyen de hashtags par tweet
+moyenne_hashtags_par_tweet
+1.4820499363512518
+section
+BONUS - Top 10 des dates avec le plus de tweets
+tweet_date	nombre_tweets
+2020-07-25	16881
+2020-08-22	11555
+2020-08-30	8375
+2020-08-02	7500
+2020-08-01	7500
+2020-07-27	7500
+2020-07-31	7500
+2020-07-26	7500
+2020-08-08	7500
+2020-08-18	7500
+section
+BONUS - Nombre de hashtags distincts
+hashtags_distincts
+37604
+section
+BONUS - Longueur moyenne du texte
+longueur_moyenne_texte
+130.00281952788262
+section
+BONUS - Top 20 hashtags hors #COVID19
+hashtag	occurrences
+#coronavirus	10174
+#covid	1636
+#pandemic	1624
+#india	1171
+#corona	1161
+#trump	1091
+#lockdown	961
+#coronaviruspandemic	882
+#covid_19	826
+#wearamask	794
+#coronavirusupdate	721
+#odisha	705
+#vaccine	699
+#china	539
+#indiafightscorona	538
+#coronavirusupdates	521
+#staysafe	495
+#breaking	480
+#usa	479
+#socialdistancing	459

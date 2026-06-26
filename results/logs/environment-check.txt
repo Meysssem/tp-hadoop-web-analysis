@@ -1,0 +1,123 @@
+
+============================================================
+Identite et systeme
+============================================================
+
+$ whoami
+meyssem
+
+$ pwd
+/home/meyssem/tp-hadoop-web-analysis
+
+$ uname -a
+Linux MSI 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+$ lsb_release -a
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.4 LTS
+Release:	24.04
+Codename:	noble
+
+============================================================
+Java
+============================================================
+
+$ java -version
+openjdk version "1.8.0_492"
+OpenJDK Runtime Environment (build 1.8.0_492-8u492-ga~us2-0ubuntu1~24.04.1-b09)
+OpenJDK 64-Bit Server VM (build 25.492-b09, mixed mode)
+
+$ javac -version
+javac 21.0.11
+
+$ /usr/lib/jvm/java-8-openjdk-amd64/bin/javac -version
+javac 1.8.0_492
+JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+
+============================================================
+Hadoop
+============================================================
+HADOOP_HOME=/usr/local/hadoop
+
+$ hadoop version
+Hadoop 3.4.1
+Source code repository https://github.com/apache/hadoop.git -r 4d7825309348956336b8f06a08322b78422849b1
+Compiled by mthakur on 2024-10-09T14:57Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum 7292fe9dba5e2e44e3a9f763fce3e680
+This command was run using /usr/local/hadoop/share/hadoop/common/hadoop-common-3.4.1.jar
+
+$ which hadoop
+/usr/local/hadoop/bin/hadoop
+
+$ which hdfs
+/usr/local/hadoop/bin/hdfs
+
+$ which yarn
+/usr/local/hadoop/bin/yarn
+
+$ hdfs getconf -confKey fs.defaultFS
+2026-06-24 23:41:07,881 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+hdfs://localhost:9000
+
+$ hdfs getconf -confKey dfs.namenode.name.dir
+2026-06-24 23:41:08,346 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+file:///home/meyssem/hadoopdata/hdfs/namenode
+
+$ hdfs getconf -confKey dfs.datanode.data.dir
+2026-06-24 23:41:08,870 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+file:///home/meyssem/hadoopdata/hdfs/datanode
+
+============================================================
+Fichiers de configuration
+============================================================
+OK: /usr/local/hadoop/etc/hadoop/core-site.xml existe
+OK: /usr/local/hadoop/etc/hadoop/hdfs-site.xml existe
+OK: /usr/local/hadoop/etc/hadoop/mapred-site.xml existe
+OK: /usr/local/hadoop/etc/hadoop/yarn-site.xml existe
+OK: /usr/local/hadoop/etc/hadoop/hadoop-env.sh existe
+OK: /usr/local/hadoop/etc/hadoop/workers existe
+
+============================================================
+Validation XML
+============================================================
+XML_OK: /usr/local/hadoop/etc/hadoop/core-site.xml
+XML_OK: /usr/local/hadoop/etc/hadoop/hdfs-site.xml
+XML_OK: /usr/local/hadoop/etc/hadoop/mapred-site.xml
+XML_OK: /usr/local/hadoop/etc/hadoop/yarn-site.xml
+
+============================================================
+Fichier workers
+============================================================
+Occurrences exactes de localhost dans workers: 1
+
+============================================================
+Dossiers HDFS locaux
+============================================================
+
+$ ls -ld /home/meyssem/hadoopdata /home/meyssem/hadoopdata/hdfs /home/meyssem/hadoopdata/hdfs/namenode /home/meyssem/hadoopdata/hdfs/datanode
+drwxr-xr-x 3 meyssem meyssem 4096 Jun 24 22:03 /home/meyssem/hadoopdata
+drwxr-xr-x 4 meyssem meyssem 4096 Jun 24 22:03 /home/meyssem/hadoopdata/hdfs
+drwxr-xr-x 2 meyssem meyssem 4096 Jun 24 22:03 /home/meyssem/hadoopdata/hdfs/datanode
+drwxr-xr-x 2 meyssem meyssem 4096 Jun 24 22:03 /home/meyssem/hadoopdata/hdfs/namenode
+NameNode non initialise: VERSION absent.
+
+============================================================
+SSH local
+============================================================
+openssh-server absent. Installer avec: sudo apt update && sudo apt install openssh-server -y
+SSH local non fonctionnel pour le moment.
+ssh: connect to host localhost port 22: Connection refused
+
+============================================================
+Processus Java Hadoop
+============================================================
+
+$ jps
+20083 Jps
+
+============================================================
+Resume
+============================================================
+Rapport enregistre dans /home/meyssem/tp-hadoop-web-analysis/results/logs/environment-check.txt

@@ -1,0 +1,34 @@
+Resume MapReduce
+================
+Date: Fri Jun 26 09:30:15 CEST 2026
+Fichier entree HDFS: /user/meyssem/tp_bigdata/processed/tweets_normalized.tsv
+JAR: /home/meyssem/tp-hadoop-web-analysis/mapreduce/target/tweet-analysis-1.0.0.jar
+Jobs executes: total, specific, hashtags
+Etat final: SUCCEEDED
+
+Nombre total de tweets:
+TOTAL_TWEETS	179108
+
+Occurrences de #COVID19:
+#covid19	100009
+
+Dix premiers hashtags par frequence:
+#covid19	100009
+#coronavirus	10174
+#covid	1636
+#pandemic	1624
+#india	1171
+#corona	1161
+#trump	1091
+#lockdown	961
+#coronaviruspandemic	882
+#covid_19	826
+
+Applications YARN terminees si disponibles:
+2026-06-26 09:30:15,302 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-06-26 09:30:15,348 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):3
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1782338655592_0001	comptage total des tweets	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0001
+application_1782338655592_0002	comptage du hashtag #covid19	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0002
+application_1782338655592_0003	frequence de tous les hashtags	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0003

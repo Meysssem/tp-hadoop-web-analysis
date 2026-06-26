@@ -1,0 +1,21 @@
+# Secrets et fichiers locaux
+kaggle.json
+*.tmp
+
+# Ancien fichier brut non utilise dans le TP final
+dataset/raw/Corona_NLP_train.csv
+
+# Compilation Java
+mapreduce/target/
+*.class
+__pycache__/
+*.pyc
+
+# Metastore Derby local
+metastore_db/
+derby.log
+hive/metastore/metastore_db/
+hive/metastore/derby.log
+
+# Journaux temporaires
+*.log.tmp

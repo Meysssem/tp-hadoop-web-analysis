@@ -1,0 +1,25 @@
+Total:
+TOTAL_TWEETS	1000
+COVID19:
+#covid19	100
+Hashtags:
+#01	1
+#18movies	1
+#316day	1
+#aa	1
+#aacounty	1
+#adult	3
+#affiliate	1
+#afp	1
+#africanhistoryclass	1
+#ageconcern	1
+#alert	1
+#allcannedout	1
+#alonetogether	1
+#aluminumcan	1
+#amazon	8
+#amazonfresh	1
+#america	1
+#amsterdam	1
+#anonymous	1
+#anxiety	1

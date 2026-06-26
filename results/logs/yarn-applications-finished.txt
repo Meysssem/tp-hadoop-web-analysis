@@ -1,0 +1,7 @@
+2026-06-26 09:30:15,302 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-06-26 09:30:15,348 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):3
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1782338655592_0001	comptage total des tweets	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0001
+application_1782338655592_0002	comptage du hashtag #covid19	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0002
+application_1782338655592_0003	frequence de tous les hashtags	           MAPREDUCE	   meyssem	root.default	          FINISHED	         SUCCEEDED	           100%	http://MSI.localdomain:19888/jobhistory/job/job_1782338655592_0003

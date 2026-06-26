@@ -1,0 +1,36 @@
+Verification HDFS...
+2026-06-26 09:27:44,922 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Creation des dossiers HDFS du TP...
+2026-06-26 09:27:46,167 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Envoi du CSV brut officiel...
+2026-06-26 09:27:47,218 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Envoi des fichiers normalises...
+2026-06-26 09:27:49,603 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-06-26 09:27:50,792 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Preparation du dossier Hive dedie au CSV...
+2026-06-26 09:27:51,977 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Verification HDFS:
+2026-06-26 09:27:53,133 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive/tweets_csv
+-rw-r--r--   1 meyssem supergroup   30061712 2026-06-26 09:27 /user/meyssem/tp_bigdata/hive/tweets_csv/tweets_normalized.csv
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/mapreduce-output
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed
+-rw-r--r--   1 meyssem supergroup   30061712 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed/tweets_normalized.csv
+-rw-r--r--   1 meyssem supergroup   29938804 2026-06-26 09:27 /user/meyssem/tp_bigdata/processed/tweets_normalized.tsv
+drwxr-xr-x   - meyssem supergroup          0 2026-06-26 09:27 /user/meyssem/tp_bigdata/raw
+-rw-r--r--   1 meyssem supergroup   68713814 2026-06-26 09:27 /user/meyssem/tp_bigdata/raw/covid19_tweets.csv
+2026-06-26 09:27:54,108 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+28.7 M  28.7 M  /user/meyssem/tp_bigdata/hive
+0       0       /user/meyssem/tp_bigdata/mapreduce-output
+57.2 M  57.2 M  /user/meyssem/tp_bigdata/processed
+65.5 M  65.5 M  /user/meyssem/tp_bigdata/raw
+
+Apercu TSV normalise dans HDFS:
+2026-06-26 09:27:55,089 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tweet_id	tweet_date	tweet_text	hashtags
+1	2020-07-25	If I smelled the scent of hand sanitizers today on someone in the past, I would think they were so intoxicated that… https://t.co/QZvYbrOgb0	
+2	2020-07-25	Hey @Yankees @YankeesPR and @MLB - wouldn't it have made more sense to have the players pay their respects to the A… https://t.co/1QvW0zgyPu	
+3	2020-07-25	@diane3443 @wdunlap @realDonaldTrump Trump never once claimed #COVID19 was a hoax. We all claim that this effort to… https://t.co/Jkk8vHWHb3	#covid19
+4	2020-07-25	@brookbanktv The one gift #COVID19 has give me is an appreciation for the simple things that were always around me… https://t.co/Z0pOAlFXcW	#covid19
+5	2020-07-25	25 July : Media Bulletin on Novel #CoronaVirusUpdates #COVID19 @kansalrohit69 @DrSyedSehrish @airnewsalerts @ANI… https://t.co/MN0EEcsJHh	#coronavirusupdates #covid19

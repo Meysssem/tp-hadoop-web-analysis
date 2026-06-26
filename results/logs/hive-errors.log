@@ -1,0 +1,352 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/meyssem/.local/apache-hive-3.1.3-bin/lib/log4j-slf4j-impl-2.17.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/local/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Hive Session ID = 9bd9e90b-93e5-4ba4-bd59-26ad81e59681
+
+Logging initialized using configuration in jar:file:/home/meyssem/.local/apache-hive-3.1.3-bin/lib/hive-common-3.1.3.jar!/hive-log4j2.properties Async: true
+Hive Session ID = 1dd2263c-4ef9-4e61-98ec-057edb93dc26
+Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
+OK
+Time taken: 0.618 seconds
+OK
+Time taken: 0.026 seconds
+OK
+Time taken: 0.066 seconds
+OK
+Time taken: 0.219 seconds
+OK
+Time taken: 1.455 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.045 seconds, Fetched: 2 row(s)
+OK
+Time taken: 0.112 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.04 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.101 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.174 seconds, Fetched: 36 row(s)
+OK
+Time taken: 0.097 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.164 seconds, Fetched: 10 row(s)
+OK
+Time taken: 0.087 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626093721_b35df2b7-f8cf-4c36-864f-b9b1ce654689
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0004, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0004/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0004
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:37:32,220 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:37:44,833 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 38.78 sec
+2026-06-26 09:37:50,995 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 41.77 sec
+MapReduce Total cumulative CPU time: 41 seconds 770 msec
+Ended Job = job_1782338655592_0004
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 41.77 sec   HDFS Read: 30074344 HDFS Write: 106 SUCCESS
+Total MapReduce CPU Time Spent: 41 seconds 770 msec
+OK
+Time taken: 30.723 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.545 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626093752_f86a3233-c14d-40c6-b269-46ac5d278902
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0005, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0005/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0005
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:38:05,029 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:38:13,273 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 11.1 sec
+2026-06-26 09:38:18,417 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 13.63 sec
+MapReduce Total cumulative CPU time: 13 seconds 630 msec
+Ended Job = job_1782338655592_0005
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0006, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0006/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0006
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-06-26 09:38:31,198 Stage-2 map = 0%,  reduce = 0%
+2026-06-26 09:38:38,389 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 3.58 sec
+2026-06-26 09:38:44,612 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 6.82 sec
+MapReduce Total cumulative CPU time: 6 seconds 820 msec
+Ended Job = job_1782338655592_0006
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 13.63 sec   HDFS Read: 30075605 HDFS Write: 902 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 6.82 sec   HDFS Read: 8368 HDFS Write: 816 SUCCESS
+Total MapReduce CPU Time Spent: 20 seconds 450 msec
+OK
+Time taken: 53.903 seconds, Fetched: 26 row(s)
+OK
+Time taken: 0.524 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626093847_894968a8-a174-400b-961a-10ecec975206
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0007, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0007/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0007
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:38:58,709 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:39:05,888 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 12.53 sec
+2026-06-26 09:39:12,062 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 16.52 sec
+MapReduce Total cumulative CPU time: 16 seconds 520 msec
+Ended Job = job_1782338655592_0007
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0008, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0008/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0008
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-06-26 09:39:23,960 Stage-2 map = 0%,  reduce = 0%
+2026-06-26 09:39:30,295 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 3.46 sec
+2026-06-26 09:39:36,439 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 6.71 sec
+MapReduce Total cumulative CPU time: 6 seconds 710 msec
+Ended Job = job_1782338655592_0008
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 16.52 sec   HDFS Read: 30074104 HDFS Write: 1152156 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 6.71 sec   HDFS Read: 1159740 HDFS Write: 637 SUCCESS
+Total MapReduce CPU Time Spent: 23 seconds 230 msec
+OK
+Time taken: 50.255 seconds, Fetched: 20 row(s)
+OK
+Time taken: 0.133 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626093937_2f063244-736e-472a-bef1-233eeed0b9e2
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0009, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0009/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0009
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:39:49,230 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:39:57,453 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 29.85 sec
+2026-06-26 09:40:04,474 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 33.42 sec
+MapReduce Total cumulative CPU time: 33 seconds 420 msec
+Ended Job = job_1782338655592_0009
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 33.42 sec   HDFS Read: 30075694 HDFS Write: 115 SUCCESS
+Total MapReduce CPU Time Spent: 33 seconds 420 msec
+OK
+Time taken: 27.839 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.075 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094005_95d6fcc2-74d7-4d66-b5de-730666c7e2c5
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0010, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0010/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0010
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:40:19,010 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:40:27,286 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 9.54 sec
+2026-06-26 09:40:34,391 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 13.89 sec
+MapReduce Total cumulative CPU time: 13 seconds 890 msec
+Ended Job = job_1782338655592_0010
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 13.89 sec   HDFS Read: 30076794 HDFS Write: 105 SUCCESS
+Total MapReduce CPU Time Spent: 13 seconds 890 msec
+OK
+Time taken: 30.851 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.078 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094036_005efd14-ccf5-4d34-9b8c-b8996ea586da
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0011, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0011/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0011
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:40:48,126 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:41:29,125 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 54.88 sec
+2026-06-26 09:41:36,309 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 59.13 sec
+MapReduce Total cumulative CPU time: 59 seconds 130 msec
+Ended Job = job_1782338655592_0011
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 59.13 sec   HDFS Read: 30079889 HDFS Write: 118 SUCCESS
+Total MapReduce CPU Time Spent: 59 seconds 130 msec
+OK
+Time taken: 60.785 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.077 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094137_cdc1a15e-2677-4b32-8467-7f4646283444
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0012, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0012/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0012
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:41:50,097 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:41:56,233 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 8.4 sec
+2026-06-26 09:42:02,389 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 11.01 sec
+MapReduce Total cumulative CPU time: 11 seconds 10 msec
+Ended Job = job_1782338655592_0012
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0013, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0013/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0013
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-06-26 09:42:15,358 Stage-2 map = 0%,  reduce = 0%
+2026-06-26 09:42:21,544 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 2.53 sec
+2026-06-26 09:42:26,703 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 5.34 sec
+MapReduce Total cumulative CPU time: 5 seconds 340 msec
+Ended Job = job_1782338655592_0013
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 11.01 sec   HDFS Read: 30075605 HDFS Write: 902 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 5.34 sec   HDFS Read: 8516 HDFS Write: 369 SUCCESS
+Total MapReduce CPU Time Spent: 16 seconds 350 msec
+OK
+Time taken: 50.295 seconds, Fetched: 10 row(s)
+OK
+Time taken: 0.49 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094228_98e7a901-5cc1-4a34-84de-c0420b70f668
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0014, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0014/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0014
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:42:38,575 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:42:46,869 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 10.39 sec
+2026-06-26 09:42:53,025 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 13.88 sec
+MapReduce Total cumulative CPU time: 13 seconds 880 msec
+Ended Job = job_1782338655592_0014
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 13.88 sec   HDFS Read: 30074969 HDFS Write: 105 SUCCESS
+Total MapReduce CPU Time Spent: 13 seconds 880 msec
+OK
+Time taken: 25.783 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.463 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094254_8eb5ca70-bb42-493b-ab59-aa90f05b9cb2
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0015, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0015/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0015
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:43:04,357 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:43:11,554 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 8.94 sec
+2026-06-26 09:43:18,719 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 11.95 sec
+MapReduce Total cumulative CPU time: 11 seconds 950 msec
+Ended Job = job_1782338655592_0015
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 11.95 sec   HDFS Read: 30077789 HDFS Write: 118 SUCCESS
+Total MapReduce CPU Time Spent: 11 seconds 950 msec
+OK
+Time taken: 25.222 seconds, Fetched: 1 row(s)
+OK
+Time taken: 0.07 seconds, Fetched: 1 row(s)
+Query ID = meyssem_20260626094319_f1f5aff2-aafe-4958-b82d-a9f17622a728
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0016, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0016/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0016
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-06-26 09:43:30,051 Stage-1 map = 0%,  reduce = 0%
+2026-06-26 09:43:37,255 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 9.22 sec
+2026-06-26 09:43:42,393 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 13.4 sec
+MapReduce Total cumulative CPU time: 13 seconds 400 msec
+Ended Job = job_1782338655592_0016
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1782338655592_0017, Tracking URL = http://MSI.localdomain:8088/proxy/application_1782338655592_0017/
+Kill Command = /usr/local/hadoop/bin/mapred job  -kill job_1782338655592_0017
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-06-26 09:43:57,375 Stage-2 map = 0%,  reduce = 0%
+2026-06-26 09:44:02,534 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 4.56 sec
+2026-06-26 09:44:07,634 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 6.61 sec
+MapReduce Total cumulative CPU time: 6 seconds 610 msec
+Ended Job = job_1782338655592_0017
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 13.4 sec   HDFS Read: 30074253 HDFS Write: 1152126 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 6.61 sec   HDFS Read: 1159700 HDFS Write: 643 SUCCESS
+Total MapReduce CPU Time Spent: 20 seconds 10 msec
+OK
+Time taken: 48.812 seconds, Fetched: 20 row(s)

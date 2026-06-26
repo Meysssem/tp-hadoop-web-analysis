@@ -1,0 +1,126 @@
+
+============================================================
+Date
+============================================================
+$ date
+Fri Jun 26 09:25:05 CEST 2026
+
+============================================================
+Version Java
+============================================================
+$ java -version
+openjdk version "1.8.0_492"
+OpenJDK Runtime Environment (build 1.8.0_492-8u492-ga~us2-0ubuntu1~24.04.1-b09)
+OpenJDK 64-Bit Server VM (build 25.492-b09, mixed mode)
+
+============================================================
+Version Hadoop
+============================================================
+$ hadoop version
+Hadoop 3.4.1
+Source code repository https://github.com/apache/hadoop.git -r 4d7825309348956336b8f06a08322b78422849b1
+Compiled by mthakur on 2024-10-09T14:57Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum 7292fe9dba5e2e44e3a9f763fce3e680
+This command was run using /usr/local/hadoop/share/hadoop/common/hadoop-common-3.4.1.jar
+
+============================================================
+Processus jps
+============================================================
+$ jps
+99760 Jps
+
+============================================================
+Rapport HDFS
+============================================================
+$ hdfs dfsadmin -report
+2026-06-26 09:25:06,824 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1016898015232 (947.06 GB)
+DFS Remaining: 1016897986560 (947.06 GB)
+DFS Used: 28672 (28 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: MSI.localdomain
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 28672 (28 KB)
+Non DFS Used: 9210806272 (8.58 GB)
+DFS Remaining: 1016897986560 (947.06 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 94.06%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Jun 26 09:25:06 CEST 2026
+Last Block Report: Thu Jun 25 00:04:08 CEST 2026
+Num of Blocks: 0
+
+
+
+============================================================
+Liste des noeuds YARN
+============================================================
+$ yarn node -list
+2026-06-26 09:25:08,074 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-06-26 09:25:08,106 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+MSI.localdomain:42513	        RUNNING	MSI.localdomain:8042	                           0
+
+============================================================
+fs.defaultFS
+============================================================
+$ hdfs getconf -confKey fs.defaultFS
+2026-06-26 09:25:09,012 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+hdfs://localhost:9000
+
+============================================================
+dfs.namenode.name.dir
+============================================================
+$ hdfs getconf -confKey dfs.namenode.name.dir
+2026-06-26 09:25:09,468 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+file:///home/meyssem/hadoopdata/hdfs/namenode
+
+============================================================
+dfs.datanode.data.dir
+============================================================
+$ hdfs getconf -confKey dfs.datanode.data.dir
+2026-06-26 09:25:09,907 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+file:///home/meyssem/hadoopdata/hdfs/datanode
+
+============================================================
+Processus Hadoop via ps
+============================================================
+$ ps -ef | grep -E 'NameNode|DataNode|SecondaryNameNode|ResourceManager|NodeManager'
+
+============================================================
+Processus Hadoop via ps confirme
+============================================================
+$ ps -ef | grep -E 'NameNode|DataNode|SecondaryNameNode|ResourceManager|NodeManager'
+meyssem    29992       1  1 08:38 ?        00:00:34 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Dproc_namenode -Djava.net.preferIPv4Stack=true -Dhdfs.audit.logger=INFO,NullAppender -Dhadoop.security.logger=INFO,RFAS -Dyarn.log.dir=/usr/local/hadoop/logs -Dyarn.log.file=hadoop-meyssem-namenode-MSI.log -Dyarn.home.dir=/usr/local/hadoop -Dyarn.root.logger=INFO,console -Djava.library.path=/usr/local/hadoop/lib/native -Dhadoop.log.dir=/usr/local/hadoop/logs -Dhadoop.log.file=hadoop-meyssem-namenode-MSI.log -Dhadoop.home.dir=/usr/local/hadoop -Dhadoop.id.str=meyssem -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml org.apache.hadoop.hdfs.server.namenode.NameNode
+meyssem    30177       1  0 08:38 ?        00:00:19 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Dproc_datanode -Djava.net.preferIPv4Stack=true -Dhadoop.security.logger=ERROR,RFAS -Dyarn.log.dir=/usr/local/hadoop/logs -Dyarn.log.file=hadoop-meyssem-datanode-MSI.log -Dyarn.home.dir=/usr/local/hadoop -Dyarn.root.logger=INFO,console -Djava.library.path=/usr/local/hadoop/lib/native -Dhadoop.log.dir=/usr/local/hadoop/logs -Dhadoop.log.file=hadoop-meyssem-datanode-MSI.log -Dhadoop.home.dir=/usr/local/hadoop -Dhadoop.id.str=meyssem -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml org.apache.hadoop.hdfs.server.datanode.DataNode
+meyssem    30443       1  0 08:38 ?        00:00:10 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Dproc_secondarynamenode -Djava.net.preferIPv4Stack=true -Dhdfs.audit.logger=INFO,NullAppender -Dhadoop.security.logger=INFO,RFAS -Dyarn.log.dir=/usr/local/hadoop/logs -Dyarn.log.file=hadoop-meyssem-secondarynamenode-MSI.log -Dyarn.home.dir=/usr/local/hadoop -Dyarn.root.logger=INFO,console -Djava.library.path=/usr/local/hadoop/lib/native -Dhadoop.log.dir=/usr/local/hadoop/logs -Dhadoop.log.file=hadoop-meyssem-secondarynamenode-MSI.log -Dhadoop.home.dir=/usr/local/hadoop -Dhadoop.id.str=meyssem -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml org.apache.hadoop.hdfs.server.namenode.SecondaryNameNode
+meyssem    30733    5186  2 08:39 pts/7    00:01:02 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Dproc_resourcemanager -Djava.net.preferIPv4Stack=true -Dservice.libdir=/usr/local/hadoop/share/hadoop/yarn,/usr/local/hadoop/share/hadoop/yarn/lib,/usr/local/hadoop/share/hadoop/hdfs,/usr/local/hadoop/share/hadoop/hdfs/lib,/usr/local/hadoop/share/hadoop/common,/usr/local/hadoop/share/hadoop/common/lib -Dyarn.log.dir=/usr/local/hadoop/logs -Dyarn.log.file=hadoop-meyssem-resourcemanager-MSI.log -Dyarn.home.dir=/usr/local/hadoop -Dyarn.root.logger=INFO,console -Dhadoop.log.dir=/usr/local/hadoop/logs -Dhadoop.log.file=hadoop-meyssem-resourcemanager-MSI.log -Dhadoop.home.dir=/usr/local/hadoop -Dhadoop.id.str=meyssem -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml -Dhadoop.security.logger=INFO,NullAppender org.apache.hadoop.yarn.server.resourcemanager.ResourceManager
+meyssem    30894       1  1 08:39 ?        00:00:37 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Dproc_nodemanager -Djava.net.preferIPv4Stack=true -Dyarn.log.dir=/usr/local/hadoop/logs -Dyarn.log.file=hadoop-meyssem-nodemanager-MSI.log -Dyarn.home.dir=/usr/local/hadoop -Dyarn.root.logger=INFO,console -Djava.library.path=/usr/local/hadoop/lib/native -Dhadoop.log.dir=/usr/local/hadoop/logs -Dhadoop.log.file=hadoop-meyssem-nodemanager-MSI.log -Dhadoop.home.dir=/usr/local/hadoop -Dhadoop.id.str=meyssem -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml -Dhadoop.security.logger=INFO,NullAppender org.apache.hadoop.yarn.server.nodemanager.NodeManager
